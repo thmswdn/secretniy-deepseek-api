@@ -1,0 +1,15 @@
+# Cookies, sessions and site data must stay local.
+chrome-profile/
+**/chrome-profile/
+.auth/
+storage-state*.json
+cookies*.json
+
+# Local configuration and generated files.
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

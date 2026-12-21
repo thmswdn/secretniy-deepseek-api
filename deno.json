@@ -1,0 +1,9 @@
+{
+  "lock": "deno.lock",
+  "tasks": {
+    "chat": "deno run -A deepseek-chat.ts",
+    "interactive": "deno run -A deepseek-chat.ts --interactive",
+    "check": "deno check browser.ts deepseek-adapter.ts deepseek-chat.ts examples/integrate.ts tests/deepseek-live-test.ts",
+    "test:live": "deno run -A tests/deepseek-live-test.ts"
+  }
+}

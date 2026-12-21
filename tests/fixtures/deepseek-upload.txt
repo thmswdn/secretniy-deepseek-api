@@ -1,0 +1,3 @@
+DeepSeek parser attachment test.
+Verification code: AMBER-9472-ORBIT
+Numbers: 17 and 25. Their sum is 42.
